@@ -1,0 +1,104 @@
+[
+  {
+    "id": "a1f1c2e4-1b01-4b7a-9a01-001",
+    "name": "John Smith",
+    "age": 28,
+    "gender": "male",
+    "phone": "+1-202-555-0101",
+    "email": "john.smith@example.com",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "country": "USA"
+  },
+  {
+    "id": "a1f1c2e4-1b01-4b7a-9a01-002",
+    "name": "Emma Johnson",
+    "age": 24,
+    "gender": "female",
+    "phone": "+44-7700-900101",
+    "email": "emma.johnson@example.com",
+    "avatar": "https://i.pravatar.cc/150?img=2",
+    "country": "UK"
+  },
+  {
+    "id": "a1f1c2e4-1b01-4b7a-9a01-003",
+    "name": "Michael Brown",
+    "age": 35,
+    "gender": "male",
+    "phone": "+61-401-234-567",
+    "email": "michael.brown@example.com",
+    "avatar": "https://i.pravatar.cc/150?img=3",
+    "country": "Australia"
+  },
+  {
+    "id": "a1f1c2e4-1b01-4b7a-9a01-004",
+    "name": "Sophia Taylor",
+    "age": 29,
+    "gender": "female",
+    "phone": "+49-151-2345678",
+    "email": "sophia.taylor@example.com",
+    "avatar": "https://i.pravatar.cc/150?img=4",
+    "country": "Germany"
+  },
+  {
+    "id": "a1f1c2e4-1b01-4b7a-9a01-005",
+    "name": "Daniel Anderson",
+    "age": 41,
+    "gender": "male",
+    "phone": "+33-612-345-678",
+    "email": "daniel.anderson@example.com",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "country": "France"
+  },
+
+  {
+    "id": "a1f1c2e4-1b01-4b7a-9a01-006",
+    "name": "Olivia Thomas",
+    "age": 22,
+    "gender": "female",
+    "phone": "+81-90-1234-5678",
+    "email": "olivia.thomas@example.com",
+    "avatar": "https://i.pravatar.cc/150?img=6",
+    "country": "Japan"
+  },
+  {
+    "id": "a1f1c2e4-1b01-4b7a-9a01-007",
+    "name": "James Wilson",
+    "age": 31,
+    "gender": "male",
+    "phone": "+1-303-555-0177",
+    "email": "james.wilson@example.com",
+    "avatar": "https://i.pravatar.cc/150?img=7",
+    "country": "USA"
+  },
+  {
+    "id": "a1f1c2e4-1b01-4b7a-9a01-008",
+    "name": "Ava Martinez",
+    "age": 26,
+    "gender": "female",
+    "phone": "+34-612-987-654",
+    "email": "ava.martinez@example.com",
+    "avatar": "https://i.pravatar.cc/150?img=8",
+    "country": "Spain"
+  },
+  {
+    "id": "a1f1c2e4-1b01-4b7a-9a01-009",
+    "name": "William Lee",
+    "age": 38,
+    "gender": "male",
+    "phone": "+82-10-4567-1234",
+    "email": "william.lee@example.com",
+    "avatar": "https://i.pravatar.cc/150?img=9",
+    "country": "South Korea"
+  },
+  {
+    "id": "a1f1c2e4-1b01-4b7a-9a01-010",
+    "name": "Mia Chen",
+    "age": 23,
+    "gender": "female",
+    "phone": "+86-138-0013-8000",
+    "email": "mia.chen@example.com",
+    "avatar": "https://i.pravatar.cc/150?img=10",
+    "country": "China"
+  }
+
+]
